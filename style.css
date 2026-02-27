@@ -1,0 +1,161 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0f172a;
+}
+
+
+main {
+    padding: 40px;
+}
+
+
+.add-data {
+    width: 100%;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.add-data h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.add-data form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.add-data form input {
+    flex: 1 1 250px;
+    padding: 12px 15px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.add-data form input:focus {
+    border-color: #22c55e;
+    box-shadow: 0 0 0 3px rgba(34,197,94,0.2);
+}
+
+.add-data button{
+    font-size: 18px;
+    font-weight: 500;
+    padding: 15px;
+    border-radius: 13px;
+    background-color: rgba(32, 178, 171, 0.568);
+    color:black;
+}
+
+.add-data button::after{
+    scale: 0.95;
+}
+
+
+.add-inventory .btn{
+    padding: 10px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.add-inventory .btn button{
+    font-size: 15px;
+    font-weight: 500;
+    padding: 5px 20px;
+    border-radius: 10px;
+    
+}
+.add-inventory .btn button:nth-child(1){
+    background-color: rgba(255, 72, 72, 0.905);
+    color: white;
+    border: 2px solid black;
+}
+.add-inventory .btn button:nth-child(2){
+    background-color:rgba(128, 128, 128, 0.437);
+    color: white;
+    border: 2px solid black;
+}
+
+
+
+
+.add-inventory {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+
+.add-inventory > div {
+    width: 280px;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+}
+
+.add-inventory > div:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+.add-inventory div h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #111827;
+    text-decoration: none;
+}
+
+.add-inventory div h3 {
+    font-size: 15px;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.add-inventory div h6 {
+    font-size: 14px;
+    color: #374151;
+}
+
+
+.add-inventory div p span {
+    font-size: 18px;
+    font-weight: 700;
+    color: #16a34a;
+}
+
+.add-inventory div h5 {
+    background: #22c55e;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    width: fit-content;
+}
+
+
+.add-inventory div p {
+    font-size: 14px;
+    color: #4b5563;
+}
