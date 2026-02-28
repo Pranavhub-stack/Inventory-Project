@@ -142,12 +142,7 @@ main {
     overflow: hidden;
 }
 
-@media (min-width : 600px) {
-    .add-inventory{
-        flex-direction: column;
-        align-items: flex-start;
-    }
-}
+
 
 
 .add-inventory>div {
